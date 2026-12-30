@@ -23,21 +23,21 @@
   "files": [
     "dist"
   ],
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.31.0",
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vitest/browser-playwright": "5.1.2",
     "@vitest/coverage-v8": "5.1.2",
-    "eslint": "10.16.0",
-    "eslint-config-silverwind": "160.0.0",
-    "playwright": "1.65.2",
-    "tsdown": "0.23.8",
-    "tsdown-config-silverwind": "5.0.1",
-    "typescript": "7.0.2",
-    "typescript-config-silverwind": "21.0.2",
-    "updates": "20.0.2",
+    "eslint": "10.17.0",
+    "eslint-config-silverwind": "162.0.1",
+    "playwright": "1.66.1",
+    "tsdown": "0.23.13",
+    "tsdown-config-silverwind": "5.0.3",
+    "typescript": "7.1.2",
+    "typescript-config-silverwind": "21.1.0",
+    "updates": "20.1.1",
     "updates-config-silverwind": "4.1.0",
-    "versions": "15.5.2",
+    "versions": "15.5.3",
     "vitest": "5.1.2",
     "vitest-config-silverwind": "13.0.0"
   }
